@@ -154,3 +154,8 @@ python3 scripts/train_ngrams.py --input authors.csv --out-rs data/ngram_weights.
 
 `authors.csv` has the columns `name,origin`, with origins `JP`, `CN`, `KR` and `OTHER`, and
 needs at least one name of each. `--input` can be combined with `--csv`.
+
+## License
+
+Apache License 2.0; see `LICENSE`. The names in `data/` come from Wikidata, which is in
+the public domain (CC0).

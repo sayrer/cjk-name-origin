@@ -108,7 +108,7 @@ def fetch_wikidata_names(qid: str, limit: int = 8000, offset: int = 0) -> List[s
         WIKIDATA_SPARQL_URL,
         params={"format": "json", "query": query},
         headers={
-            "User-Agent": "CjkNameOriginTrainer/2.0 (https://github.com/example/cjk-name-origin)",
+            "User-Agent": "CjkNameOriginTrainer/2.0 (https://github.com/sayrer/cjk-name-origin)",
             "Accept": "application/sparql-results+json",
         },
         timeout=90,
